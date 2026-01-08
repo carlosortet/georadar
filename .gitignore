@@ -1,0 +1,40 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# Build artifacts
+node_modules/
+dist/
+build/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Legacy build files (keep in repo but ignore new ones)
+# assets/legacy/ is tracked
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# PDF drafts (keep final versions in docs/)
+*.pdf.draft

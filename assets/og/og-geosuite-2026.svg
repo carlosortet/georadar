@@ -1,0 +1,55 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#212529"/>
+      <stop offset="100%" style="stop-color:#343A40"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00FF88"/>
+      <stop offset="100%" style="stop-color:#00D4FF"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="1100" cy="100" r="200" fill="#00FF88" opacity="0.05"/>
+  <circle cx="100" cy="530" r="150" fill="#00D4FF" opacity="0.05"/>
+  
+  <!-- Top accent line -->
+  <rect x="0" y="0" width="1200" height="6" fill="url(#accentGrad)"/>
+  
+  <!-- 498AS Logo area -->
+  <text x="80" y="100" font-family="SF Mono, Fira Code, monospace" font-size="42" font-weight="700" fill="#00FF88">498AS_</text>
+  <text x="80" y="130" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#6C757D" letter-spacing="2">THE AI POWERHOUSE</text>
+  
+  <!-- Main title -->
+  <text x="80" y="280" font-family="Inter, system-ui, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">GEO Suite 2026</text>
+  
+  <!-- Subtitle -->
+  <text x="80" y="350" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="400" fill="#ADB5BD">Manual de Referencia</text>
+  
+  <!-- Description -->
+  <text x="80" y="420" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#6C757D">Métricas, KPIs y Metodología para</text>
+  <text x="80" y="455" font-family="Inter, system-ui, sans-serif" font-size="22" fill="#6C757D">Generative Engine Optimization</text>
+  
+  <!-- Bottom bar with gradient -->
+  <rect x="0" y="530" width="1200" height="100" fill="#1a1d21"/>
+  
+  <!-- URL -->
+  <text x="80" y="585" font-family="SF Mono, Fira Code, monospace" font-size="20" fill="#00FF88">georadar.app/GEOmetrics2026</text>
+  
+  <!-- Right side icons/badges -->
+  <rect x="750" y="555" width="120" height="35" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="810" y="578" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">GEOradar</text>
+  
+  <rect x="890" y="555" width="80" height="35" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="930" y="578" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">S.A.M.</text>
+  
+  <rect x="990" y="555" width="120" height="35" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="1050" y="578" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">GEODesk AI</text>
+  
+  <!-- Accent corner -->
+  <polygon points="1200,0 1200,120 1080,0" fill="#00FF88" opacity="0.15"/>
+</svg>
